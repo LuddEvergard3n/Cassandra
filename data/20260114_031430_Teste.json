@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-01-14T03:14:30.684536",
+  "scenario": {
+    "name": "Teste",
+    "parameters": {
+      "a": "12",
+      "b": "2134",
+      "c": "123"
+    }
+  },
+  "result": {
+    "scenario": "Teste",
+    "metrics": {
+      "parameter_count": 3,
+      "completeness_score": 1.0,
+      "quality_score": 1.0,
+      "empty_values": [],
+      "type_distribution": {
+        "numeric": 3
+      }
+    },
+    "status": "valid",
+    "from_cache": false
+  }
+}

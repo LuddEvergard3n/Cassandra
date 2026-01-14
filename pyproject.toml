@@ -1,0 +1,11 @@
+[project]
+name = "cassandra"
+version = "0.1.0"
+description = "Cassandra — Analytical Uncertainty & Scenario Exploration Tool"
+requires-python = ">=3.11"
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+select = ["E", "F", "B"]

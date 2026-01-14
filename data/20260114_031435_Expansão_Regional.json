@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-01-14T03:14:35.692908",
+  "scenario": {
+    "name": "Expansão Regional",
+    "parameters": {
+      "budget": "500000",
+      "region": "South America",
+      "timeline": "12months"
+    }
+  },
+  "result": {
+    "scenario": "Expansão Regional",
+    "metrics": {
+      "parameter_count": 3,
+      "completeness_score": 1.0,
+      "quality_score": 1.0,
+      "empty_values": [],
+      "type_distribution": {
+        "numeric": 1,
+        "text": 2
+      }
+    },
+    "status": "valid",
+    "from_cache": false
+  }
+}
